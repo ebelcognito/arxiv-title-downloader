@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "arXiv Title Downloader",
+  "version": "1.0",
+  "description": "Got tired of random arXiv papers clogging up my system haha — saves PDFs with the paper title as the filename.",
+  "permissions": ["downloads"],
+  "host_permissions": ["*://*.arxiv.org/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://arxiv.org/abs/*", "*://arxiv.org/pdf/*", "*://arxiv.org/html/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
