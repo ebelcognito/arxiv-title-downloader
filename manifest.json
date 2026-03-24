@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "arXiv Title Downloader",
   "version": "1.0",
-  "description": "Downloads arXiv papers using the paper title as the filename instead of the arXiv ID.",
+  "description": "Got tired of random arXiv papers clogging up my system haha — saves PDFs with the paper title as the filename.",
   "permissions": ["downloads"],
   "host_permissions": ["*://*.arxiv.org/*"],
   "content_scripts": [
